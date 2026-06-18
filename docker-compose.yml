@@ -5,6 +5,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+    image: sunkennunu/monorepo-frontend:latest
     ports:
       - "8080:80"
 
@@ -12,5 +13,6 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
+    image: sunkennunu/monorepo-backend:latest
     ports:
       - "3000:3000"
